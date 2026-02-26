@@ -11,9 +11,9 @@ public class PalindromeCheckerApp {
             }
         }
         if (ispalindrone){
-            System.out.println(word + " is a Palindrome");
+            System.out.println(word + " is a Palindrome ");
         } else {
-            System.out.println(word + " is a Palindrome");
+            System.out.println(word + " is a Palindrome ");
         }
 
     }
